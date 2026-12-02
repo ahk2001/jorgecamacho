@@ -37,7 +37,7 @@
     if (!revealEls.length) return;
 
     const revealVisible = () => {
-      const limit = (window.innerHeight || 900) + 300;
+      const limit = (window.innerHeight || 900) + 500;
       for (let i = revealEls.length - 1; i >= 0; i--) {
         const el = revealEls[i];
         const rect = el.getBoundingClientRect();
@@ -56,7 +56,7 @@
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting || entry.boundingClientRect.top <= window.innerHeight + 300) {
+          if (entry.isIntersecting || entry.boundingClientRect.top <= window.innerHeight + 500) {
             entry.target.classList.add('is-visible');
             observer.unobserve(entry.target);
             const idx = revealEls.indexOf(entry.target);
@@ -64,22 +64,23 @@
           }
         });
       },
-      { threshold: 0.01, rootMargin: '300px 0px 300px 0px' }
+      { threshold: 0.01, rootMargin: '500px 0px 500px 0px' }
     );
 
     revealEls.forEach((el) => observer.observe(el));
 
-    let fallbackTimer = null;
+    let rafId = null;
     const onScrollCheck = () => {
       if (!revealEls.length) {
         window.removeEventListener('scroll', onScrollCheck);
         return;
       }
-      if (fallbackTimer !== null) return;
-      fallbackTimer = window.setTimeout(() => {
-        fallbackTimer = null;
-        revealVisible();
-      }, 120);
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(() => {
+          rafId = null;
+          revealVisible();
+        });
+      }
     };
 
     window.addEventListener('scroll', onScrollCheck, { passive: true });
@@ -679,17 +680,49 @@
 
   const initHeroVisibilityPause = () => {
     const hero = document.getElementById('hero');
-    if (!hero || !('IntersectionObserver' in window)) return;
+    if (!hero) return;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          hero.classList.toggle('is-offscreen', !entry.isIntersecting);
-        });
-      },
-      { threshold: 0 }
-    );
-    observer.observe(hero);
+    let heroHeight = hero.offsetHeight || window.innerHeight || 900;
+    let lastOffscreen = null;
+    let rafId = null;
+
+    const syncOffscreen = () => {
+      rafId = null;
+      const offscreen = window.scrollY >= heroHeight;
+      if (offscreen === lastOffscreen) return;
+      lastOffscreen = offscreen;
+      hero.classList.toggle('is-offscreen', offscreen);
+    };
+
+    const scheduleSync = () => {
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(syncOffscreen);
+      }
+    };
+
+    const onResize = () => {
+      heroHeight = hero.offsetHeight || window.innerHeight || 900;
+      scheduleSync();
+    };
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          const isIntersecting = entries[0]?.isIntersecting ?? true;
+          const offscreen = !isIntersecting && window.scrollY >= heroHeight * 0.95;
+          if (offscreen !== lastOffscreen) {
+            lastOffscreen = offscreen;
+            hero.classList.toggle('is-offscreen', offscreen);
+          }
+        },
+        { threshold: 0 }
+      );
+      observer.observe(hero);
+    }
+
+    syncOffscreen();
+    window.addEventListener('scroll', scheduleSync, { passive: true });
+    window.addEventListener('resize', onResize, { passive: true });
   };
 
   const initArtistParallax = () => {
@@ -735,7 +768,6 @@
       observer.observe(section);
     }
 
-    initHeroVisibilityPause();
     update();
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll, { passive: true });
@@ -798,15 +830,15 @@
       }, 1300);
     };
 
-    // Wait for slower letter construction (~1.9s)
+    // Wait for letter construction (~1.4s)
     window.setTimeout(() => {
       buildReady = true;
       tryFinish();
-    }, 1900);
+    }, 1400);
 
     const isMobile = window.innerWidth < 768;
     const bgAssets = [
-      isMobile ? 'assets/images/homemobile.png' : 'assets/images/homedesktop.png',
+      isMobile ? 'assets/images/homemobile.jpg' : 'assets/images/homedesktop.jpg',
       'assets/images/studio-space.jpg'
     ];
 
@@ -1433,6 +1465,7 @@
     resetScrollToHome();
     initWhatsAppTriage();
     initHeroScrollMorph();
+    initHeroVisibilityPause();
     initHeroHover();
     initPreloader();
     initScrollReveal();

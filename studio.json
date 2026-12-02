@@ -28,8 +28,8 @@
     "email": ""
   },
   "images": {
-    "hero_desktop": "assets/images/homedesktop.png",
-    "hero_mobile": "assets/images/homemobile.png",
+    "hero_desktop": "assets/images/homedesktop.jpg",
+    "hero_mobile": "assets/images/homemobile.jpg",
     "studio_space": "assets/images/studio-space.jpg"
   },
   "works_section": {

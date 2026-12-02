@@ -19,7 +19,7 @@
   --overlay-backdrop: rgba(10, 10, 10, 0.94);
 
   /* Hero Responsive Backgrounds & Vignette */
-  --hero-bg-image: url('assets/images/homemobile.png');
+  --hero-bg-image: url('assets/images/homemobile.jpg');
   --gradient-hero: radial-gradient(
     circle at center,
     rgba(10, 10, 10, 0) 0%,
@@ -55,7 +55,7 @@
 
 @media (min-width: 768px) {
   :root {
-    --hero-bg-image: url('assets/images/homedesktop.png');
+    --hero-bg-image: url('assets/images/homedesktop.jpg');
   }
 }
 
@@ -142,7 +142,7 @@ body.is-preloading .hero-top-meta {
 
 .hero-bg,
 .hero-top-meta {
-  transition: opacity 1s var(--ease-editorial) 0.25s;
+  transition: opacity 0.6s var(--ease-editorial);
 }
 
 .hero-title-minimal.is-preloading-title {
@@ -761,7 +761,9 @@ button {
   flex-direction: column;
   justify-content: flex-end;
   padding-block: 96px 18px;
-  background-color: transparent;
+  clip-path: inset(0);
+  -webkit-clip-path: inset(0);
+  background-color: var(--bg-primary);
 }
 
 .hero-bg {
@@ -770,8 +772,6 @@ button {
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
-  contain: strict;
-  transform: translateZ(0);
 }
 
 .section.reveal {
@@ -790,7 +790,6 @@ button {
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
-  will-change: transform, opacity;
 }
 
 .hero-layer-base {
@@ -1201,7 +1200,6 @@ html.is-safari .hero-layer-echo {
 .works-intro-grid.reveal .works-index-line,
 .works-intro-grid.reveal .works-statement {
   opacity: 0;
-  will-change: transform, opacity;
 }
 
 .works-intro-grid.reveal .works-kicker {
@@ -1219,16 +1217,10 @@ html.is-safari .hero-layer-echo {
 }
 
 .works-intro-grid.reveal .works-statement {
-  transform: translate3d(0, 26px, 0);
-  filter: blur(4px);
+  transform: translate3d(0, 22px, 0);
   transition:
-    opacity 0.7s var(--ease-editorial) 0.24s,
-    transform 0.75s var(--ease-editorial) 0.24s,
-    filter 0.65s var(--ease-editorial) 0.24s;
-}
-
-html.is-safari .works-intro-grid.reveal .works-statement {
-  filter: none;
+    opacity 0.65s var(--ease-editorial) 0.2s,
+    transform 0.7s var(--ease-editorial) 0.2s;
 }
 
 .works-intro-grid.reveal.is-visible .works-kicker,
@@ -1236,7 +1228,6 @@ html.is-safari .works-intro-grid.reveal .works-statement {
 .works-intro-grid.reveal.is-visible .works-statement {
   opacity: 1;
   transform: translate3d(0, 0, 0);
-  filter: blur(0);
 }
 
 @media (min-width: 768px) {
@@ -1312,6 +1303,7 @@ html.is-safari .works-intro-grid.reveal .works-statement {
   display: flex;
   flex-direction: column;
   width: 100%;
+  background-color: var(--bg-primary);
 }
 
 .tattoo-band {
@@ -1328,8 +1320,6 @@ html.is-safari .works-intro-grid.reveal .works-statement {
   text-align: left;
   overflow: hidden;
   cursor: pointer;
-  isolation: isolate;
-  transform: translateZ(0);
 }
 
 .tattoo-band.is-hidden {
@@ -1348,13 +1338,13 @@ html.is-safari .works-intro-grid.reveal .works-statement {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transform: scale(1.18) translateZ(0);
-  filter: blur(16px) saturate(1.25) brightness(0.54);
+  transform: scale(1.12);
+  filter: blur(10px) saturate(1.25) brightness(0.5);
 }
 
 html.is-safari .tattoo-band-bg img {
-  transform: scale(1.16) translateZ(0);
-  filter: blur(12px) saturate(1.2) brightness(0.54);
+  transform: scale(1.1);
+  filter: blur(8px) saturate(1.2) brightness(0.5);
 }
 
 .tattoo-band-bg::after {
@@ -1665,25 +1655,16 @@ html.is-safari .tattoo-band-bg img {
   position: relative;
   width: 100%;
   height: 100%;
-  filter: blur(28px);
-  opacity: 0.25;
-  transform: scale(1.04);
+  opacity: 0.35;
+  transform: scale(1.03);
   transition:
-    filter 1.15s var(--ease-editorial),
-    opacity 0.9s var(--ease-editorial),
-    transform 1.15s var(--ease-editorial);
-  will-change: filter, opacity, transform;
+    opacity 0.75s var(--ease-editorial),
+    transform 0.95s var(--ease-editorial);
 }
 
 .artist-fullscreen.is-visible .artist-fullscreen-media {
-  filter: blur(0px);
   opacity: 1;
   transform: scale(1);
-}
-
-html.is-safari .artist-fullscreen-media {
-  filter: none;
-  will-change: opacity, transform;
 }
 
 .artist-fullscreen-img {
@@ -1693,7 +1674,6 @@ html.is-safari .artist-fullscreen-media {
   object-position: center 28%;
   display: block;
   transform: translate3d(0, var(--artist-img-y, 0px), 0) scale(1.06);
-  will-change: transform;
 }
 
 .artist-fullscreen-overlay {
@@ -1710,7 +1690,6 @@ html.is-safari .artist-fullscreen-media {
   flex-direction: column;
   gap: 8px;
   transform: translate3d(0, var(--artist-text-y, 0px), 0);
-  will-change: transform;
 }
 
 .artist-fullscreen-name {
@@ -1950,7 +1929,6 @@ html.is-safari .artist-fullscreen-media {
     background-color var(--duration-ui) var(--ease-editorial),
     border-color var(--duration-ui) var(--ease-editorial),
     color var(--duration-ui) var(--ease-editorial);
-  will-change: transform, opacity;
 }
 
 .showcase-layout.reveal.is-visible .showcase-item {
@@ -1969,7 +1947,6 @@ html.is-safari .artist-fullscreen-media {
   transition:
     opacity 0.65s var(--ease-editorial) 0.1s,
     transform 0.7s var(--ease-editorial) 0.1s;
-  will-change: transform, opacity;
 }
 
 .showcase-layout.reveal.is-visible .showcase-stage {
@@ -1982,7 +1959,6 @@ html.is-safari .artist-fullscreen-media {
   transition:
     transform 0.85s var(--ease-editorial) 0.12s,
     opacity var(--duration-ui) var(--ease-editorial);
-  will-change: transform;
 }
 
 .showcase-layout.reveal.is-visible .showcase-media img {
@@ -2002,7 +1978,6 @@ html.is-safari .artist-fullscreen-media {
   transition:
     opacity 0.5s var(--ease-editorial),
     transform 0.55s var(--ease-editorial);
-  will-change: transform, opacity;
 }
 
 .showcase-layout.reveal.is-visible .showcase-caption > .stack-sm,
@@ -2119,9 +2094,8 @@ html.is-safari .artist-fullscreen-media {
     radial-gradient(circle at 52% 46%, rgba(224, 90, 71, 0.22) 0%, rgba(224, 90, 71, 0) 38%),
     radial-gradient(circle at 46% 54%, rgba(120, 150, 210, 0.16) 0%, rgba(120, 150, 210, 0) 44%),
     url('assets/images/studio-space.jpg') center / cover no-repeat;
-  opacity: 0.7;
-  filter: brightness(1.08) contrast(1.08);
-  transform: scale(1.03);
+  opacity: 0.72;
+  transform: scale(1.02);
 }
 
 .reviews-stage-bg::after {
@@ -2130,9 +2104,9 @@ html.is-safari .artist-fullscreen-media {
   inset: 0;
   background: radial-gradient(
     circle at center,
-    rgba(7, 7, 7, 0.24) 0%,
-    rgba(7, 7, 7, 0.48) 58%,
-    rgba(7, 7, 7, 0.86) 100%
+    rgba(7, 7, 7, 0.42) 0%,
+    rgba(7, 7, 7, 0.62) 58%,
+    rgba(7, 7, 7, 0.88) 100%
   );
 }
 
@@ -2217,11 +2191,11 @@ html.is-safari .artist-fullscreen-media {
   gap: 28px;
   background: linear-gradient(
     145deg,
-    rgba(28, 28, 28, 0.54) 0%,
-    rgba(12, 12, 12, 0.42) 100%
+    rgba(28, 28, 28, 0.68) 0%,
+    rgba(12, 12, 12, 0.58) 100%
   );
-  backdrop-filter: blur(22px) saturate(160%);
-  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  backdrop-filter: blur(10px) saturate(125%);
+  -webkit-backdrop-filter: blur(10px) saturate(125%);
   border: 1px solid rgba(255, 255, 255, 0.14);
   box-shadow:
     0 24px 60px rgba(0, 0, 0, 0.55),
@@ -2231,6 +2205,11 @@ html.is-safari .artist-fullscreen-media {
     border-color 0.35s var(--ease-editorial),
     background 0.35s var(--ease-editorial),
     box-shadow 0.35s var(--ease-editorial);
+}
+
+html.is-safari .review-card {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 
 .review-card:hover {
