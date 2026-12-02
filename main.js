@@ -1388,13 +1388,9 @@
       const rect = hero.getBoundingClientRect();
       if (!rect.width || !rect.height) return;
 
-      const nx = Math.max(-1, Math.min(1, ((lastX - rect.left) / rect.width) * 2 - 1));
-      const ny = Math.max(-1, Math.min(1, ((lastY - rect.top) / rect.height) * 2 - 1));
       const px = (((lastX - rect.left) / rect.width) * 100).toFixed(2);
       const py = (((lastY - rect.top) / rect.height) * 100).toFixed(2);
 
-      heroBg.style.setProperty('--hero-mx', nx.toFixed(3));
-      heroBg.style.setProperty('--hero-my', ny.toFixed(3));
       heroBg.style.setProperty('--hero-px', `${px}%`);
       heroBg.style.setProperty('--hero-py', `${py}%`);
     };
@@ -1422,8 +1418,6 @@
 
     hero.addEventListener('pointerleave', () => {
       hero.classList.remove('is-hovering');
-      heroBg.style.setProperty('--hero-mx', '0');
-      heroBg.style.setProperty('--hero-my', '0');
     });
   };
 
