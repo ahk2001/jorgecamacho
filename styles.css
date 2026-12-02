@@ -817,6 +817,55 @@ button {
   animation-play-state: paused;
 }
 
+.hero-spotlight {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  mix-blend-mode: soft-light;
+  background: radial-gradient(
+    560px circle at var(--hero-px, 50%) var(--hero-py, 50%),
+    rgba(255, 255, 255, 0.24) 0%,
+    rgba(255, 255, 255, 0.08) 38%,
+    transparent 70%
+  );
+  transition: opacity 0.45s var(--ease-editorial);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hero-layer {
+    transition: translate 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s var(--ease-editorial);
+  }
+
+  .hero-layer-base {
+    translate: calc(var(--hero-mx, 0) * -10px) calc(var(--hero-my, 0) * -10px) 0;
+  }
+
+  .hero-layer-echo {
+    translate: calc(var(--hero-mx, 0) * 14px) calc(var(--hero-my, 0) * 12px) 0;
+  }
+
+  .hero-layer-red {
+    translate: calc(var(--hero-mx, 0) * 20px) calc(var(--hero-my, 0) * -14px) 0;
+  }
+
+  .hero-layer-cyan {
+    translate: calc(var(--hero-mx, 0) * -20px) calc(var(--hero-my, 0) * 14px) 0;
+  }
+
+  .hero.is-hovering .hero-layer-red {
+    opacity: 0.68;
+  }
+
+  .hero.is-hovering .hero-layer-cyan {
+    opacity: 0.6;
+  }
+
+  .hero.is-hovering .hero-spotlight {
+    opacity: 1;
+  }
+}
+
 /* Safari / WebKit: mantém o efeito cromático e de movimento sem o filtro SVG feTurbulence que trava a CPU */
 html.is-safari .hero-layer {
   -webkit-backface-visibility: hidden;

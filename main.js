@@ -1372,10 +1372,66 @@
     window.scrollTo(0, 0);
   });
 
+  const initHeroHover = () => {
+    const hero = document.getElementById('hero');
+    const heroBg = hero ? hero.querySelector('.hero-bg') : null;
+    if (!hero || !heroBg) return;
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    let rafId = null;
+    let lastX = 0;
+    let lastY = 0;
+
+    const applyMove = () => {
+      rafId = null;
+      const rect = hero.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+
+      const nx = Math.max(-1, Math.min(1, ((lastX - rect.left) / rect.width) * 2 - 1));
+      const ny = Math.max(-1, Math.min(1, ((lastY - rect.top) / rect.height) * 2 - 1));
+      const px = (((lastX - rect.left) / rect.width) * 100).toFixed(2);
+      const py = (((lastY - rect.top) / rect.height) * 100).toFixed(2);
+
+      heroBg.style.setProperty('--hero-mx', nx.toFixed(3));
+      heroBg.style.setProperty('--hero-my', ny.toFixed(3));
+      heroBg.style.setProperty('--hero-px', `${px}%`);
+      heroBg.style.setProperty('--hero-py', `${py}%`);
+    };
+
+    hero.addEventListener('pointerenter', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      hero.classList.add('is-hovering');
+    });
+
+    hero.addEventListener(
+      'pointermove',
+      (e) => {
+        if (e.pointerType !== 'mouse') return;
+        lastX = e.clientX;
+        lastY = e.clientY;
+        if (!hero.classList.contains('is-hovering')) {
+          hero.classList.add('is-hovering');
+        }
+        if (rafId === null) {
+          rafId = window.requestAnimationFrame(applyMove);
+        }
+      },
+      { passive: true }
+    );
+
+    hero.addEventListener('pointerleave', () => {
+      hero.classList.remove('is-hovering');
+      heroBg.style.setProperty('--hero-mx', '0');
+      heroBg.style.setProperty('--hero-my', '0');
+    });
+  };
+
   const boot = () => {
     resetScrollToHome();
     initWhatsAppTriage();
     initHeroScrollMorph();
+    initHeroHover();
     initPreloader();
     initScrollReveal();
     initArtistParallax();
