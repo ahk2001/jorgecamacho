@@ -663,6 +663,21 @@
     track.addEventListener('pointercancel', stopDragging);
   };
 
+  const initHeroVisibilityPause = () => {
+    const hero = document.getElementById('hero');
+    if (!hero || !('IntersectionObserver' in window)) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          hero.classList.toggle('is-offscreen', !entry.isIntersecting);
+        });
+      },
+      { threshold: 0 }
+    );
+    observer.observe(hero);
+  };
+
   const initArtistParallax = () => {
     const section = document.getElementById('equipo');
     if (!section) return;
@@ -670,9 +685,11 @@
 
     let rafId = null;
     let lastClamped = null;
+    let isNearViewport = true;
 
     const update = () => {
       rafId = null;
+      if (!isNearViewport) return;
       const rect = section.getBoundingClientRect();
       const vh = window.innerHeight || 1;
       const total = vh + rect.height;
@@ -687,11 +704,24 @@
     };
 
     const onScroll = () => {
+      if (!isNearViewport) return;
       if (rafId === null) {
         rafId = window.requestAnimationFrame(update);
       }
     };
 
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          isNearViewport = entries[0]?.isIntersecting ?? true;
+          if (isNearViewport) onScroll();
+        },
+        { rootMargin: '200px 0px' }
+      );
+      observer.observe(section);
+    }
+
+    initHeroVisibilityPause();
     update();
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll, { passive: true });
