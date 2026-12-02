@@ -7,6 +7,12 @@
 (() => {
   'use strict';
 
+  const ua = navigator.userAgent || '';
+  const isSafari = /^((?!chrome|android|crios|fxios|edgios).)*safari/i.test(ua) || /iPad|iPhone|iPod/.test(ua);
+  if (isSafari) {
+    document.documentElement.classList.add('is-safari');
+  }
+
   if ('scrollRestoration' in history) {
     history.scrollRestoration = 'manual';
   }

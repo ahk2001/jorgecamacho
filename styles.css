@@ -784,20 +784,91 @@ button {
 }
 
 .hero-layer-base {
-  filter: brightness(1.05) contrast(1.05);
-  animation: heroBreath 12s ease-in-out infinite alternate;
+  filter: url(#liquid-wave) brightness(1.06) contrast(1.06);
+  animation: heroBreath 11s ease-in-out infinite alternate;
+}
+
+.hero-layer-echo {
+  opacity: 0.34;
+  mix-blend-mode: lighten;
+  filter: blur(7px) contrast(1.25);
+  animation: heroEcho 6.5s ease-in-out infinite alternate;
+}
+
+.hero-layer-red {
+  opacity: 0.52;
+  mix-blend-mode: screen;
+  filter: url(#chroma-red);
+  animation: heroDriftRed 7.2s ease-in-out infinite alternate;
+}
+
+.hero-layer-cyan {
+  opacity: 0.45;
+  mix-blend-mode: screen;
+  filter: url(#chroma-cyan);
+  animation: heroDriftCyan 8.4s ease-in-out infinite alternate;
 }
 
 .hero.is-offscreen .hero-layer {
   animation-play-state: paused;
 }
 
+/* Safari / WebKit: mantém o efeito cromático e de movimento sem o filtro SVG feTurbulence que trava a CPU */
+html.is-safari .hero-layer {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+html.is-safari .hero-layer-base {
+  filter: brightness(1.06) contrast(1.06);
+}
+
+html.is-safari .hero-layer-echo {
+  filter: blur(3px) contrast(1.2);
+}
+
 @keyframes heroBreath {
   0% {
-    transform: scale(1.02) translate3d(0, 0, 0);
+    transform: scale(1.03) translate3d(0, 0, 0);
   }
   100% {
-    transform: scale(1.07) translate3d(0, -6px, 0);
+    transform: scale(1.08) translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes heroEcho {
+  0% {
+    transform: scale(1.06) translate3d(-14px, 4px, 0) skewX(-0.6deg);
+  }
+  50% {
+    transform: scale(1.1) translate3d(16px, -6px, 0) skewX(0.7deg);
+  }
+  100% {
+    transform: scale(1.07) translate3d(-10px, -4px, 0) skewX(-0.4deg);
+  }
+}
+
+@keyframes heroDriftRed {
+  0% {
+    transform: scale(1.05) translate3d(-10px, -3px, 0) skewY(-0.5deg);
+  }
+  50% {
+    transform: scale(1.09) translate3d(12px, 5px, 0) skewY(0.6deg);
+  }
+  100% {
+    transform: scale(1.06) translate3d(-6px, 4px, 0) skewY(-0.3deg);
+  }
+}
+
+@keyframes heroDriftCyan {
+  0% {
+    transform: scale(1.06) translate3d(10px, 3px, 0) skewY(0.5deg);
+  }
+  50% {
+    transform: scale(1.08) translate3d(-13px, -4px, 0) skewY(-0.6deg);
+  }
+  100% {
+    transform: scale(1.07) translate3d(7px, -3px, 0) skewY(0.4deg);
   }
 }
 
@@ -1091,9 +1162,15 @@ button {
 
 .works-intro-grid.reveal .works-statement {
   transform: translate3d(0, 26px, 0);
+  filter: blur(4px);
   transition:
     opacity 0.7s var(--ease-editorial) 0.24s,
-    transform 0.75s var(--ease-editorial) 0.24s;
+    transform 0.75s var(--ease-editorial) 0.24s,
+    filter 0.65s var(--ease-editorial) 0.24s;
+}
+
+html.is-safari .works-intro-grid.reveal .works-statement {
+  filter: none;
 }
 
 .works-intro-grid.reveal.is-visible .works-kicker,
@@ -1101,6 +1178,7 @@ button {
 .works-intro-grid.reveal.is-visible .works-statement {
   opacity: 1;
   transform: translate3d(0, 0, 0);
+  filter: blur(0);
 }
 
 @media (min-width: 768px) {
@@ -1212,8 +1290,13 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transform: scale(1.35);
+  filter: blur(56px) saturate(1.35) brightness(0.56);
+}
+
+html.is-safari .tattoo-band-bg img {
   transform: scale(1.22) translateZ(0);
-  filter: blur(18px) saturate(1.25) brightness(0.55);
+  filter: blur(18px) saturate(1.3) brightness(0.56);
 }
 
 .tattoo-band-bg::after {
@@ -1524,17 +1607,25 @@ button {
   position: relative;
   width: 100%;
   height: 100%;
+  filter: blur(28px);
   opacity: 0.25;
-  transform: scale(1.04) translateZ(0);
+  transform: scale(1.04);
   transition:
+    filter 1.15s var(--ease-editorial),
     opacity 0.9s var(--ease-editorial),
     transform 1.15s var(--ease-editorial);
-  will-change: opacity, transform;
+  will-change: filter, opacity, transform;
 }
 
 .artist-fullscreen.is-visible .artist-fullscreen-media {
+  filter: blur(0px);
   opacity: 1;
-  transform: scale(1) translateZ(0);
+  transform: scale(1);
+}
+
+html.is-safari .artist-fullscreen-media {
+  filter: none;
+  will-change: opacity, transform;
 }
 
 .artist-fullscreen-img {
