@@ -761,16 +761,20 @@ button {
   flex-direction: column;
   justify-content: flex-end;
   padding-block: 96px 18px;
-  overflow: hidden;
   background-color: transparent;
 }
 
 .hero-bg {
-  position: absolute;
+  position: fixed;
   inset: -4%;
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
+  transform: translateZ(0);
+}
+
+.hero.is-offscreen .hero-bg {
+  visibility: hidden;
 }
 
 .hero-layer {
