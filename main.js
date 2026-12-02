@@ -69,18 +69,17 @@
 
     revealEls.forEach((el) => observer.observe(el));
 
-    let rafId = null;
+    let fallbackTimer = null;
     const onScrollCheck = () => {
       if (!revealEls.length) {
         window.removeEventListener('scroll', onScrollCheck);
         return;
       }
-      if (rafId === null) {
-        rafId = window.requestAnimationFrame(() => {
-          rafId = null;
-          revealVisible();
-        });
-      }
+      if (fallbackTimer !== null) return;
+      fallbackTimer = window.setTimeout(() => {
+        fallbackTimer = null;
+        revealVisible();
+      }, 120);
     };
 
     window.addEventListener('scroll', onScrollCheck, { passive: true });
@@ -517,6 +516,13 @@
 
     if (!title || !textEl || !header || !bottomBar) return;
 
+    let triggerY = 400;
+    const computeTriggerY = () => {
+      const headerHeight = header.offsetHeight || 72;
+      const titleTop = title.getBoundingClientRect().top + window.scrollY;
+      triggerY = Math.max(80, titleTop - headerHeight * 0.72);
+    };
+
     const fit = () => {
       title.style.fontSize = '100px';
       const available = bottomBar.clientWidth;
@@ -525,14 +531,16 @@
         const fittedSize = Math.max(24, Math.floor((available / measured) * 100));
         title.style.fontSize = `${fittedSize}px`;
       }
+      computeTriggerY();
     };
 
     let morphRaf = null;
+    let lastArrived = null;
     const updateScroll = () => {
       morphRaf = null;
-      const headerHeight = header.offsetHeight || 72;
-      const titleRect = title.getBoundingClientRect();
-      const arrivedAtTop = titleRect.top <= headerHeight * 0.72;
+      const arrivedAtTop = window.scrollY >= triggerY;
+      if (arrivedAtTop === lastArrived) return;
+      lastArrived = arrivedAtTop;
 
       title.classList.toggle('is-hidden-by-header', arrivedAtTop);
       header.classList.toggle('is-morphed', arrivedAtTop);
