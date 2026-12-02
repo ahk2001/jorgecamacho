@@ -817,6 +817,32 @@ button {
   animation-play-state: paused;
 }
 
+.hero-focus-reveal {
+  position: absolute;
+  inset: 0;
+  background-image: var(--hero-bg-image);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  filter: brightness(1.16) contrast(1.14) saturate(1.08);
+  opacity: 0;
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(
+    260px circle at var(--hero-px, 50%) var(--hero-py, 50%),
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.85) 42%,
+    transparent 74%
+  );
+  mask-image: radial-gradient(
+    260px circle at var(--hero-px, 50%) var(--hero-py, 50%),
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.85) 42%,
+    transparent 74%
+  );
+  transform: scale(1.04) translateZ(0);
+  transition: opacity 0.4s var(--ease-editorial);
+}
+
 .hero-spotlight {
   position: absolute;
   inset: 0;
@@ -824,15 +850,16 @@ button {
   pointer-events: none;
   mix-blend-mode: soft-light;
   background: radial-gradient(
-    560px circle at var(--hero-px, 50%) var(--hero-py, 50%),
-    rgba(255, 255, 255, 0.24) 0%,
-    rgba(255, 255, 255, 0.08) 38%,
-    transparent 70%
+    480px circle at var(--hero-px, 50%) var(--hero-py, 50%),
+    rgba(255, 255, 255, 0.28) 0%,
+    rgba(255, 255, 255, 0.08) 40%,
+    transparent 72%
   );
   transition: opacity 0.45s var(--ease-editorial);
 }
 
 @media (hover: hover) and (pointer: fine) {
+  .hero.is-hovering .hero-focus-reveal,
   .hero.is-hovering .hero-spotlight {
     opacity: 1;
   }
