@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JORGE CAMACHO — Estudio de Tatuajes en Manzanares (Ciudad Real)</title>
+  <meta name="description" content="Estudio de tatuajes en Manzanares, Ciudad Real. Especialistas en Realismo en negro y gris, Blackwork, Fine Line y Cover-up bajo protocolo sanitario homologado." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffffff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-preloading">
+  <!-- Preloader Backdrop -->
+  <div id="site-preloader" class="site-preloader" role="status" aria-live="polite" aria-label="Cargando Jorge Camacho">
+    <div class="preloader-track" aria-hidden="true">
+      <div id="preloader-bar" class="preloader-bar"></div>
+    </div>
+  </div>
+
+  <!-- SVG Filters for Hallucinogenic RGB Chromatic Split & Light Liquid Wave -->
+  <svg class="hero-svg-filters" aria-hidden="true">
+    <defs>
+      <filter id="liquid-wave" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.007 0.014"
+          numOctaves="1"
+          seed="2"
+          result="noise"
+        >
+          <animate
+            attributeName="baseFrequency"
+            dur="12s"
+            values="0.006 0.013;0.011 0.021;0.006 0.013"
+            repeatCount="indefinite"
+          />
+        </feTurbulence>
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="noise"
+          scale="14"
+          xChannelSelector="R"
+          yChannelSelector="G"
+        />
+      </filter>
+      <filter id="chroma-red" color-interpolation-filters="sRGB">
+        <feColorMatrix
+          type="matrix"
+          values="1 0 0 0 0
+                  0 0.25 0 0 0
+                  0 0 0 0 0
+                  0 0 0 1 0"
+        />
+      </filter>
+      <filter id="chroma-cyan" color-interpolation-filters="sRGB">
+        <feColorMatrix
+          type="matrix"
+          values="0 0 0 0 0
+                  0 0.85 0 0 0
+                  0 0 1 0 0
+                  0 0 0 1 0"
+        />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- Header -->
+  <header id="site-header" class="site-header">
+    <div class="site-header-inner">
+      <a href="#hero" class="brand-mark bold-m" aria-label="Jorge Camacho inicio">Jorge Camacho</a>
+
+      <a href="#hero" class="header-center-logo heading-4" aria-label="Jorge Camacho — Volver arriba">Jorge Camacho</a>
+
+      <a
+        href="https://wa.me/34600000000?text=Hola%20Jorge%20Camacho%2C%20quiero%20pedir%20presupuesto%20para%20un%20tatuaje."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-toggle"
+      >
+        <span class="nav-toggle-label regular-s">Presupuesto</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
+        <a href="#trabajos" class="nav-link regular-s">Trabajos</a>
+        <a href="#equipo" class="nav-link regular-s">Equipo</a>
+        <a href="#contacto" class="nav-link regular-s">Contacto</a>
+        <a
+          href="https://wa.me/34600000000?text=Hola%20Jorge%20Camacho%2C%20quiero%20pedir%20presupuesto%20para%20un%20tatuaje."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-link regular-s text-primary"
+        >
+          Presupuesto
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero (Minimalist Centered + Hallucinogenic Background) -->
+    <section id="hero" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-layer hero-layer-base"></div>
+        <div class="hero-layer hero-layer-echo"></div>
+        <div class="hero-layer hero-layer-red"></div>
+        <div class="hero-layer hero-layer-cyan"></div>
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-bottom-bar">
+          <h1 id="hero-morph-title" class="hero-title-minimal" aria-label="Jorge Camacho">
+            <span class="hero-title-text" aria-hidden="true">
+              <span class="hero-word"><span class="hero-char">J</span><span class="hero-char">o</span><span class="hero-char">r</span><span class="hero-char">g</span><span class="hero-char">e</span></span><span class="hero-char hero-char-space">&nbsp;</span><span class="hero-word"><span class="hero-char">C</span><span class="hero-char">a</span><span class="hero-char">m</span><span class="hero-char">a</span><span class="hero-char">c</span><span class="hero-char">h</span><span class="hero-char">o</span></span>
+            </span>
+          </h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Portfólio / Galeria (Full-Width Editorial Bands) -->
+    <section id="trabajos" class="section section-works">
+      <div class="works-intro">
+        <div class="container">
+          <div class="works-intro-grid reveal">
+            <div class="works-intro-meta">
+              <span class="works-kicker">(TRABAJOS)</span>
+              <div class="works-index-line">
+                <span class="works-index-num">02</span>
+                <span class="works-index-label">INSTAGRAM @JORGECAMACHOTATTOO</span>
+              </div>
+            </div>
+
+            <div class="works-intro-body">
+              <h2 class="works-statement">
+                Piezas reales <span>sin filtros ni retoques.</span> Tinta sólida, realismo en negro y gris y cicatrización honesta <span>en nuestra piel.</span>
+              </h2>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tattoo-bands">
+        <button
+          type="button"
+          class="tattoo-card tattoo-band"
+          data-category="realismo"
+          data-lightbox-src="assets/images/tattoo-01.jpg"
+          data-lightbox-alt="Tatuaje de realismo en negro y gris de Cristo con corona de espinas en hombro"
+          data-title="Corona de espinas"
+          data-artist="Jorge Camacho"
+          data-style="Realismo · 6h sesión"
+        >
+          <div class="tattoo-band-bg" aria-hidden="true">
+            <img src="assets/images/tattoo-01.jpg" alt="" />
+          </div>
+          <div class="tattoo-band-inner">
+            <span class="tattoo-band-title">Corona de espinas</span>
+            <div class="tattoo-band-media">
+              <img src="assets/images/tattoo-01.jpg" alt="Tatuaje de realismo en negro y gris de Cristo con corona de espinas en hombro" />
+            </div>
+            <span class="tattoo-band-year">2025</span>
+          </div>
+          <span class="tattoo-band-caption">REALISMO / JORGE CAMACHO · HOMBRO · SESIÓN DE 6 HORAS — RETRATO EN NEGRO Y GRIS</span>
+        </button>
+
+        <button
+          type="button"
+          class="tattoo-card tattoo-band"
+          data-category="realismo"
+          data-lightbox-src="assets/images/tattoo-02.jpg"
+          data-lightbox-alt="Tatuaje realista de león rugiendo en antebrazo en negro y gris"
+          data-title="Rugido en la roca"
+          data-artist="Jorge Camacho"
+          data-style="Realismo · 5h sesión"
+        >
+          <div class="tattoo-band-bg" aria-hidden="true">
+            <img src="assets/images/tattoo-02.jpg" alt="" />
+          </div>
+          <div class="tattoo-band-inner">
+            <span class="tattoo-band-title">Rugido en la roca</span>
+            <div class="tattoo-band-media">
+              <img src="assets/images/tattoo-02.jpg" alt="Tatuaje realista de león rugiendo en antebrazo en negro y gris" />
+            </div>
+            <span class="tattoo-band-year">2025</span>
+          </div>
+          <span class="tattoo-band-caption">REALISMO / JORGE CAMACHO · ANTEBRAZO · SESIÓN DE 5 HORAS — FAUNA EN NEGRO Y GRIS</span>
+        </button>
+
+        <button
+          type="button"
+          class="tattoo-card tattoo-band"
+          data-category="realismo"
+          data-lightbox-src="assets/images/tattoo-03.jpg"
+          data-lightbox-alt="Tatuaje realista de leona con tres cachorros en hombro"
+          data-title="Leona y manada"
+          data-artist="Jorge Camacho"
+          data-style="Realismo · 6h sesión"
+        >
+          <div class="tattoo-band-bg" aria-hidden="true">
+            <img src="assets/images/tattoo-03.jpg" alt="" />
+          </div>
+          <div class="tattoo-band-inner">
+            <span class="tattoo-band-title">Leona y manada</span>
+            <div class="tattoo-band-media">
+              <img src="assets/images/tattoo-03.jpg" alt="Tatuaje realista de leona con tres cachorros en hombro" />
+            </div>
+            <span class="tattoo-band-year">2025</span>
+          </div>
+          <span class="tattoo-band-caption">REALISMO / JORGE CAMACHO · HOMBRO · SESIÓN DE 6 HORAS — COMPOSICIÓN EN SOMBRAS SUAVES</span>
+        </button>
+
+        <button
+          type="button"
+          class="tattoo-card tattoo-band"
+          data-category="realismo"
+          data-lightbox-src="assets/images/tattoo-04.jpg"
+          data-lightbox-alt="Tatuaje realista del dios egipcio Horus con cetro y templos en antebrazo"
+          data-title="Horus solar"
+          data-artist="Jorge Camacho"
+          data-style="Realismo · 6h sesión"
+        >
+          <div class="tattoo-band-bg" aria-hidden="true">
+            <img src="assets/images/tattoo-04.jpg" alt="" />
+          </div>
+          <div class="tattoo-band-inner">
+            <span class="tattoo-band-title">Horus solar</span>
+            <div class="tattoo-band-media">
+              <img src="assets/images/tattoo-04.jpg" alt="Tatuaje realista del dios egipcio Horus con cetro y templos en antebrazo" />
+            </div>
+            <span class="tattoo-band-year">2025</span>
+          </div>
+          <span class="tattoo-band-caption">REALISMO / JORGE CAMACHO · ANTEBRAZO · SESIÓN DE 6 HORAS — MITOLOGÍA EGIPCIA</span>
+        </button>
+
+        <button
+          type="button"
+          class="tattoo-card tattoo-band"
+          data-category="blackwork"
+          data-lightbox-src="assets/images/tattoo-05.jpg"
+          data-lightbox-alt="Tatuaje blackwork de caballero templario con espada y escudo"
+          data-title="Caballero templario"
+          data-artist="Jorge Camacho"
+          data-style="Blackwork · 4h sesión"
+        >
+          <div class="tattoo-band-bg" aria-hidden="true">
+            <img src="assets/images/tattoo-05.jpg" alt="" />
+          </div>
+          <div class="tattoo-band-inner">
+            <span class="tattoo-band-title">Caballero templario</span>
+            <div class="tattoo-band-media">
+              <img src="assets/images/tattoo-05.jpg" alt="Tatuaje blackwork de caballero templario con espada y escudo" />
+            </div>
+            <span class="tattoo-band-year">2024</span>
+          </div>
+          <span class="tattoo-band-caption">BLACKWORK / JORGE CAMACHO · PIERNA · SESIÓN DE 4 HORAS — TEXTURA EN PUNTILLISMO Y GRISES</span>
+        </button>
+      </div>
+
+      <a
+        href="https://www.instagram.com/jorgecamachotattoo/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="works-all-bar reveal"
+      >
+        <span class="works-all-text">Ver más trabajos en @jorgecamachotattoo <sup>(5)</sup></span>
+        <svg class="icon works-all-arrow" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- 3. O Tatuador (Artista residente — Fullscreen) -->
+    <section id="equipo" class="section artist-fullscreen reveal">
+      <div class="artist-fullscreen-media">
+        <img
+          src="assets/images/artist-01.jpg"
+          alt="Jorge Camacho, fundador y especialista en Realismo en negro y gris"
+          class="artist-fullscreen-img"
+         
+        />
+      </div>
+      <div class="artist-fullscreen-overlay">
+        <div class="artist-fullscreen-meta">
+          <span class="eyebrow bold-s">Fundador &amp; Artista principal</span>
+          <h2 class="artist-fullscreen-name">Jorge Camacho</h2>
+          <p class="artist-fullscreen-role">Realismo &amp; Black and Grey</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Portfólio em Destaque (Piezas en detalle — Formato Split Interativo) -->
+    <section id="destacados" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow bold-s">Archivo técnico · Sin filtros</span>
+          <h2 class="heading-2">Piezas en detalle</h2>
+        </div>
+
+        <div class="showcase-layout reveal">
+          <div class="showcase-list" role="tablist" aria-label="Seleccionar pieza destacada">
+            <button
+              type="button"
+              class="showcase-item is-active"
+              role="tab"
+              aria-selected="true"
+              data-showcase-src="assets/images/tattoo-06.jpg"
+              data-showcase-alt="Tatuaje realista de rostro femenino nórdico con cuervo y runa en antebrazo"
+              data-showcase-title="Retrato nórdico y cuervo"
+              data-showcase-desc="Composición vertical adaptada al antebrazo con contraste profundo en el plumaje del cuervo, brillos nítidos en la mirada y degradados suaves en el rostro."
+              data-showcase-artist="Jorge Camacho"
+              data-showcase-zone="Antebrazo exterior"
+              data-showcase-duration="6 horas · 1 sesión"
+            >
+              <div class="showcase-item-left">
+                <span class="showcase-index">01</span>
+                <div class="stack-sm">
+                  <span class="bold-m">Valkiria y cuervo</span>
+                  <span class="regular-s">Realismo · Jorge Camacho</span>
+                </div>
+              </div>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              class="showcase-item"
+              role="tab"
+              aria-selected="false"
+              data-showcase-src="assets/images/tattoo-07.jpg"
+              data-showcase-alt="Tatuaje realista de león sobre jugador de fútbol con dorsal 10 en estadio"
+              data-showcase-title="Homenaje en el estadio"
+              data-showcase-desc="Fusión de retrato animal realista y escena narrativa de estadio en microdetalle. Escala de grises equilibrada para conservar la lectura de la figura a distancia."
+              data-showcase-artist="Jorge Camacho"
+              data-showcase-zone="Antebrazo completo"
+              data-showcase-duration="5 horas · 1 sesión"
+            >
+              <div class="showcase-item-left">
+                <span class="showcase-index">02</span>
+                <div class="stack-sm">
+                  <span class="bold-m">León y dorsal 10</span>
+                  <span class="regular-s">Realismo · Jorge Camacho</span>
+                </div>
+              </div>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              class="showcase-item"
+              role="tab"
+              aria-selected="false"
+              data-showcase-src="assets/images/tattoo-08.jpg"
+              data-showcase-alt="Tatuaje dark realism de payaso con textura orgánica y grietas en negro y gris"
+              data-showcase-title="Payaso en textura dark"
+              data-showcase-desc="Pieza de alto contraste trabajada con negros saturados, volúmenes profundos y microtexturas agrietadas en la piel sin saturar el poro."
+              data-showcase-artist="Jorge Camacho"
+              data-showcase-zone="Antebrazo"
+              data-showcase-duration="6 horas · 1 sesión"
+            >
+              <div class="showcase-item-left">
+                <span class="showcase-index">03</span>
+                <div class="stack-sm">
+                  <span class="bold-m">Dark horror orgánico</span>
+                  <span class="regular-s">Black &amp; Grey · Jorge Camacho</span>
+                </div>
+              </div>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              class="showcase-item"
+              role="tab"
+              aria-selected="false"
+              data-showcase-src="assets/images/tattoo-09.jpg"
+              data-showcase-alt="Tatuaje de geisha sombría con flores de cerezo y trazos sumi-e en antebrazo"
+              data-showcase-title="Geisha y trazos de tinta"
+              data-showcase-desc="Retrato oriental con mirada velada, flores de cerezo en reserva de piel y pinceladas fluidas tipo sumi-e que envuelven la muñeca."
+              data-showcase-artist="Jorge Camacho"
+              data-showcase-zone="Antebrazo interno"
+              data-showcase-duration="4,5 horas · 1 sesión"
+            >
+              <div class="showcase-item-left">
+                <span class="showcase-index">04</span>
+                <div class="stack-sm">
+                  <span class="bold-m">Geisha sumi-e</span>
+                  <span class="regular-s">Realismo &amp; Blackwork · Jorge Camacho</span>
+                </div>
+              </div>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+
+          <article class="showcase-stage">
+            <div class="showcase-media">
+              <img
+                id="showcase-image"
+                src="assets/images/tattoo-06.jpg"
+                alt="Tatuaje realista de rostro femenino nórdico con cuervo y runa en antebrazo"
+              />
+            </div>
+
+            <div class="showcase-caption">
+              <div class="stack-sm">
+                <h3 id="showcase-title" class="heading-3">Retrato nórdico y cuervo</h3>
+              </div>
+
+              <div class="showcase-specs">
+                <div class="stack-sm">
+                  <span class="bold-s text-secondary">Artista</span>
+                  <span id="showcase-artist" class="bold-m">Jorge Camacho</span>
+                </div>
+                <div class="stack-sm">
+                  <span class="bold-s text-secondary">Zona</span>
+                  <span id="showcase-zone" class="bold-m">Antebrazo exterior</span>
+                </div>
+                <div class="stack-sm">
+                  <span class="bold-s text-secondary">Sesión</span>
+                  <span id="showcase-duration" class="bold-m">6 horas · 1 sesión</span>
+                </div>
+              </div>
+
+              <div class="cluster">
+                <a
+                  id="showcase-whatsapp"
+                  href="https://wa.me/34600000000?text=Hola%20Jorge%20Camacho%2C%20quiero%20un%20presupuesto%20similar%20a%20%22Retrato%20n%C3%B3rdico%20y%20cuervo%22%20de%20Jorge%20Camacho."
+                  data-ref-title="Retrato nórdico y cuervo"
+                  data-ref-artist="Jorge Camacho"
+                  data-ref-zone="Antebrazo exterior"
+                  data-ref-style="Realismo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <span>Quiero algo similar</span>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Como Funciona o Orçamento (Proceso) -->
+    <section id="proceso" class="section section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow bold-s">Sin formularios largos</span>
+          <h2 class="heading-2">Cómo funciona el presupuesto</h2>
+          <p class="regular-m">
+            Tres pasos directos por WhatsApp para valorar tu idea, asignarte al artista adecuado y cerrar tu cita.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="step-card reveal">
+            <span class="step-number">01</span>
+            <h3 class="heading-3">Envía tu idea y tamaño por WhatsApp</h3>
+            <p class="regular-m">
+              Cuéntanos qué quieres tatuarte, la zona del cuerpo, el tamaño aproximado en cm y 1 o 2 fotos de referencia.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-number">02</span>
+            <h3 class="heading-3">Recibe el presupuesto y agenda</h3>
+            <p class="regular-m">
+              Te respondemos en menos de 24h con precio cerrado, duración estimada y fechas libres para reservar con señal.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-number">03</span>
+            <h3 class="heading-3">Sesión en el estudio</h3>
+            <p class="regular-m">
+              Revisamos el diseño final juntos sobre tu piel antes de empezar, tatuamos en cabina privada y te explicamos el cuidado.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Avaliações (Reseñas) -->
+    <section id="resenas" class="section section-reviews">
+      <div class="reviews-sticky-stage" aria-hidden="false">
+        <div class="reviews-stage-bg" aria-hidden="true"></div>
+        <div class="reviews-hero-copy">
+          <h2 class="reviews-hero-title">Clientes que confían en nuestra tinta.</h2>
+          <p class="reviews-hero-sub">
+            Opiniones reales sobre el trato, la limpieza del estudio y el resultado tras la cicatrización.
+          </p>
+        </div>
+      </div>
+
+      <div class="container reviews-flow-wrap">
+        <div class="reviews-flow">
+          <article class="review-card">
+            <div class="stack-md">
+              <div class="review-stars" aria-label="5 de 5 estrellas">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-quote">
+                &quot;Me hice un retrato en realismo con Jorge y el nivel de detalle y limpieza del estudio impresiona desde que entras.&quot;
+              </p>
+              <p class="review-detail">
+                Abrió todo el material delante de mí y el resultado curado quedó brutal, con unas sombras limpias y naturales.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">AM</span>
+              <div class="review-author-meta">
+                <span class="bold-m">Alejandro Morales</span>
+                <span class="regular-s">Realismo</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stack-md">
+              <div class="review-stars" aria-label="5 de 5 estrellas">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-quote">
+                &quot;Jorge captó exactamente la idea que llevaba tiempo buscando. Me asesoró sobre el tamaño y la composición en el brazo.&quot;
+              </p>
+              <p class="review-detail">
+                Trato muy cercano, diseño personalizado al milímetro y cero prisas durante toda la sesión.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">LJ</span>
+              <div class="review-author-meta">
+                <span class="bold-m">Laura Jiménez</span>
+                <span class="regular-s">Realismo</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stack-md">
+              <div class="review-stars" aria-label="5 de 5 estrellas">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-quote">
+                &quot;Fui desde otro pueblo de Ciudad Real por recomendación y superó todas las expectativas con mi pieza en negro y gris.&quot;
+              </p>
+              <p class="review-detail">
+                Presupuesto claro desde el minuto uno, estudio impecable y seguimiento completo de la curación.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">DS</span>
+              <div class="review-author-meta">
+                <span class="bold-m">David Sánchez</span>
+                <span class="regular-s">Blackwork</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stack-md">
+              <div class="review-stars" aria-label="5 de 5 estrellas">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-quote">
+                &quot;Era mi primer tatuaje grande y estaba nervioso, pero el ambiente del estudio transmite mucha calma y profesionalidad.&quot;
+              </p>
+              <p class="review-detail">
+                Cuidan cada detalle desde la primera consulta hasta las pautas de cuidado posterior. Volveré seguro.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">ER</span>
+              <div class="review-author-meta">
+                <span class="bold-m">Elena Ruiz</span>
+                <span class="regular-s">Realismo</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Perguntas Frequentes (FAQ) -->
+    <section id="faq" class="section section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow bold-s">Dudas frecuentes</span>
+          <h2 class="heading-2">Preguntas frecuentes</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span class="bold-m">¿Cómo funciona la señal para reservar cita?</span>
+              <svg class="icon icon-md faq-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </button>
+            <div class="faq-panel is-open">
+              <p class="regular-m">
+                Para bloquear día y sesión solicitamos una señal previa que se descuenta íntegramente del precio final del tatuaje. Si necesitas cambiar la fecha, avísanos con al menos 48 horas de antelación.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span class="bold-m">¿Qué cuidados debo seguir después de tatuarme?</span>
+              <svg class="icon icon-md faq-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="regular-m">
+                Al terminar colocamos un parche protector transpirable o film según la pieza y te entregamos la guía escrita: lavado con jabón neutro, hidratación ligera sin exceso, evitar sol directo, piscina o mar durante 15 días y no rascar las costras.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span class="bold-m">¿Cuál es la edad mínima para tatuarse?</span>
+              <svg class="icon icon-md faq-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="regular-m">
+                La edad mínima en nuestro estudio es de 18 años cumplidos, presentando DNI, NIE o pasaporte en vigor el día de la sesión. No realizamos tatuajes a menores aunque vengan acompañados.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span class="bold-m">¿Cómo puedo pedir presupuesto para un diseño personalizado?</span>
+              <svg class="icon icon-md faq-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="regular-m">
+                Escríbenos por WhatsApp indicando la idea o estilo, la zona del cuerpo, el tamaño aproximado en centímetros y si tienes imágenes de referencia para darte una valoración precisa.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span class="bold-m">¿Hacéis cover-ups o arreglos de tatuajes antiguos?</span>
+              <svg class="icon icon-md faq-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p class="regular-m">
+                Sí. Envíanos una foto nítida con luz natural del tatuaje actual por WhatsApp y valoraremos si se puede cubrir directamente o qué enfoque dará el mejor resultado.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Localização e Contato (Contacto) -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <div class="split-layout">
+          <div class="stack-lg reveal">
+            <div>
+              <span class="eyebrow bold-s">Visítanos o escríbenos</span>
+              <h2 class="heading-2">Ubicación y contacto</h2>
+            </div>
+
+            <div class="contact-meta-list">
+              <div class="contact-meta-row">
+                <span class="bold-s text-secondary">Dirección exacta</span>
+                <span class="bold-m">Barrio Nuevo Manzanares, 3 · 13200 Manzanares, Ciudad Real</span>
+              </div>
+              <div class="contact-meta-row">
+                <span class="bold-s text-secondary">Horario de atención</span>
+                <span class="bold-m">Lunes a Sábado · 11:00 a 20:00 (con cita previa)</span>
+              </div>
+              <div class="contact-meta-row">
+                <span class="bold-s text-secondary">Teléfono / WhatsApp</span>
+                <span class="bold-m">+34 600 000 000</span>
+              </div>
+            </div>
+
+            <div class="cluster">
+              <a
+                href="https://wa.me/34600000000?text=Hola%20Jorge%20Camacho%2C%20quiero%20pedir%20presupuesto%20para%20un%20tatuaje."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <span>Pedir presupuesto por WhatsApp</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-frame reveal">
+            <iframe
+              title="Mapa de ubicación de Jorge Camacho en Manzanares"
+              src="https://www.google.com/maps?q=Jorge+Camacho+Tattoo+Studio%2C+Barrio+Nuevo+Manzanares+3%2C+Manzanares%2C+Ciudad+Real%2C+Espa%C3%B1a&output=embed"
+             
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé (Footer) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="stack-sm">
+        <span class="heading-4">Jorge Camacho · Estudio de Tatuajes</span>
+        <span class="regular-s">Barrio Nuevo Manzanares, 3, 13200 Manzanares, Ciudad Real, España · © 2026 Jorge Camacho Tattoo Studio</span>
+      </div>
+
+      <div class="footer-legal-links">
+        <button type="button" class="nav-link bold-s btn-link" data-legal="aviso">Aviso Legal</button>
+        <button type="button" class="nav-link bold-s btn-link" data-legal="privacidad">Política de Privacidad</button>
+        <a
+          href="https://www.instagram.com/jorgecamachotattoo/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-icon"
+          aria-label="Instagram de Jorge Camacho"
+        >
+          <svg class="icon icon-md" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="0.8" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Visor de tatuajes">
+    <div class="lightbox-top">
+      <span id="lightbox-counter" class="bold-s text-secondary">01 / 05</span>
+      <button id="lightbox-close" type="button" class="btn-icon" aria-label="Cerrar visor">
+        <svg class="icon icon-md" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="lightbox-stage" class="lightbox-stage">
+      <button id="lightbox-prev" type="button" class="btn-icon lightbox-nav lightbox-prev" aria-label="Trabajo anterior">
+        <svg class="icon icon-md" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M15 6l-6 6 6 6" />
+        </svg>
+      </button>
+
+      <img id="lightbox-image" class="lightbox-image" src="" alt="" />
+
+      <button id="lightbox-next" type="button" class="btn-icon lightbox-nav lightbox-next" aria-label="Siguiente trabajo">
+        <svg class="icon icon-md" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 6l6 6-6 6" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="lightbox-bottom">
+      <div class="stack-sm">
+        <span id="lightbox-title" class="bold-m"></span>
+        <span id="lightbox-meta" class="regular-s"></span>
+      </div>
+
+      <a
+        id="lightbox-whatsapp"
+        href="https://wa.me/34600000000"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary"
+      >
+        <span>Quiero algo similar</span>
+        <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- Legal Info Modal (Aviso Legal / Política de Privacidad) -->
+  <div id="legal-modal" class="legal-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="legal-modal-title">
+    <div class="legal-modal-card">
+      <div class="legal-modal-header">
+        <h3 id="legal-modal-title" class="heading-3"></h3>
+        <button id="legal-modal-close" type="button" class="btn-icon" aria-label="Cerrar aviso legal">
+          <svg class="icon icon-md" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+      <div id="legal-modal-body" class="stack-md regular-m"></div>
+    </div>
+  </div>
+
+  <!-- WhatsApp Triage Modal -->
+  <div id="triage-modal" class="triage-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="triage-modal-title">
+    <div class="triage-modal-card">
+      <div class="triage-modal-header">
+        <div class="stack-sm">
+          <div class="triage-step-meta">
+            <span class="eyebrow bold-s">Triaje rápido</span>
+            <span id="triage-step-counter" class="triage-step-counter bold-s">01 / 04</span>
+          </div>
+          <h3 id="triage-modal-title" class="heading-3">Estilo y zona</h3>
+        </div>
+        <button id="triage-modal-close" type="button" class="btn-icon" aria-label="Cerrar triaje">
+          <svg class="icon icon-md" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="triage-progress" aria-hidden="true">
+        <div id="triage-progress-bar" class="triage-progress-bar"></div>
+      </div>
+
+      <form id="triage-form" class="triage-form" novalidate>
+        <!-- Paso 1: Estilo y Zona -->
+        <div class="triage-step is-active" data-triage-step="1">
+          <div class="triage-group">
+            <span class="triage-label bold-s">Estilo del tatuaje <span class="text-secondary">(obligatorio)</span></span>
+            <div class="triage-chips" data-triage-group="style" role="radiogroup" aria-label="Estilo del tatuaje">
+              <button type="button" class="triage-chip" data-value="Realismo" aria-checked="false" role="radio">Realismo</button>
+              <button type="button" class="triage-chip" data-value="Black &amp; Grey" aria-checked="false" role="radio">Black &amp; Grey</button>
+              <button type="button" class="triage-chip" data-value="Blackwork" aria-checked="false" role="radio">Blackwork</button>
+              <button type="button" class="triage-chip" data-value="Retrato" aria-checked="false" role="radio">Retrato</button>
+              <button type="button" class="triage-chip" data-value="Cover-up" aria-checked="false" role="radio">Cover-up</button>
+              <button type="button" class="triage-chip" data-value="A consultar" aria-checked="false" role="radio">A consultar</button>
+            </div>
+          </div>
+
+          <div class="triage-group">
+            <span class="triage-label bold-s">Zona del cuerpo <span class="text-secondary">(obligatorio)</span></span>
+            <div class="triage-chips" data-triage-group="zone" role="radiogroup" aria-label="Zona del cuerpo">
+              <button type="button" class="triage-chip" data-value="Antebrazo" aria-checked="false" role="radio">Antebrazo</button>
+              <button type="button" class="triage-chip" data-value="Brazo / Hombro" aria-checked="false" role="radio">Brazo / Hombro</button>
+              <button type="button" class="triage-chip" data-value="Pierna / Gemelo" aria-checked="false" role="radio">Pierna / Gemelo</button>
+              <button type="button" class="triage-chip" data-value="Espalda / Pecho" aria-checked="false" role="radio">Espalda / Pecho</button>
+              <button type="button" class="triage-chip" data-value="Mano / Cuello" aria-checked="false" role="radio">Mano / Cuello</button>
+              <button type="button" class="triage-chip" data-value="Otra zona" aria-checked="false" role="radio">Otra zona</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Paso 2: Tamaño, Tinta y Artista -->
+        <div class="triage-step" data-triage-step="2" hidden>
+          <div class="triage-group">
+            <span class="triage-label bold-s">Tamaño aproximado</span>
+            <div class="triage-chips" data-triage-group="size" role="radiogroup" aria-label="Tamaño aproximado">
+              <button type="button" class="triage-chip" data-value="Mini (< 5 cm)" aria-checked="false" role="radio">Mini (&lt; 5 cm)</button>
+              <button type="button" class="triage-chip" data-value="Pequeño (5–10 cm)" aria-checked="false" role="radio">5–10 cm</button>
+              <button type="button" class="triage-chip" data-value="Mediano (10–20 cm)" aria-checked="false" role="radio">10–20 cm</button>
+              <button type="button" class="triage-chip" data-value="Grande (+20 cm)" aria-checked="false" role="radio">+20 cm</button>
+            </div>
+          </div>
+
+          <div class="triage-group">
+            <span class="triage-label bold-s">Tinta / Acabado</span>
+            <div class="triage-chips" data-triage-group="ink" role="radiogroup" aria-label="Tinta o acabado">
+              <button type="button" class="triage-chip is-selected" data-value="Negro y gris" aria-checked="true" role="radio">Negro y gris</button>
+              <button type="button" class="triage-chip" data-value="Línea fina" aria-checked="false" role="radio">Línea fina</button>
+              <button type="button" class="triage-chip" data-value="Con color" aria-checked="false" role="radio">Con color</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Paso 3: Fecha y Detalles -->
+        <div class="triage-step" data-triage-step="3" hidden>
+          <div class="triage-row-2">
+            <div class="triage-group">
+              <span id="triage-date-label" class="triage-label bold-s">Fecha deseada</span>
+              <div class="triage-date-field">
+                <input id="triage-date" type="hidden" value="" />
+                <button
+                  type="button"
+                  id="triage-date-trigger"
+                  class="triage-input triage-date-trigger"
+                  aria-labelledby="triage-date-label"
+                  aria-expanded="false"
+                  aria-haspopup="dialog"
+                >
+                  <span id="triage-date-display" class="triage-date-placeholder">Seleccionar fecha</span>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="17" />
+                    <path d="M16 2v4M8 2v4M3 10h18" />
+                  </svg>
+                </button>
+
+                <div id="triage-calendar" class="triage-calendar-popover" role="dialog" aria-label="Elegir fecha" hidden>
+                  <div class="triage-cal-header">
+                    <button type="button" id="triage-cal-prev" class="triage-cal-nav" aria-label="Mes anterior">
+                      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M15 6l-6 6 6 6" />
+                      </svg>
+                    </button>
+                    <span id="triage-cal-month" class="bold-s"></span>
+                    <button type="button" id="triage-cal-next" class="triage-cal-nav" aria-label="Mes siguiente">
+                      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M9 6l6 6-6 6" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="triage-cal-weekdays" aria-hidden="true">
+                    <span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span>
+                  </div>
+                  <div id="triage-cal-grid" class="triage-cal-grid" role="grid"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="triage-group">
+              <span class="triage-label bold-s">Franja horaria</span>
+              <div class="triage-chips" data-triage-group="slot" role="radiogroup" aria-label="Franja horaria">
+                <button type="button" class="triage-chip is-selected" data-value="Flexible" aria-checked="true" role="radio">Flexible</button>
+                <button type="button" class="triage-chip" data-value="Mañana (11:00–14:30)" aria-checked="false" role="radio">Mañana</button>
+                <button type="button" class="triage-chip" data-value="Tarde (15:30–20:00)" aria-checked="false" role="radio">Tarde</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="triage-row-2">
+            <div class="triage-group">
+              <label for="triage-name" class="triage-label bold-s">Tu nombre</label>
+              <input id="triage-name" type="text" class="triage-input" placeholder="Ej. Laura Martínez" autocomplete="name" />
+            </div>
+
+            <div class="triage-group">
+              <label for="triage-notes" class="triage-label bold-s">Idea o detalles</label>
+              <input id="triage-notes" type="text" class="triage-input" placeholder="Ej. Tengo fotos de referencia..." />
+            </div>
+          </div>
+        </div>
+
+        <!-- Paso 4: Resumen y Envío -->
+        <div class="triage-step" data-triage-step="4" hidden>
+          <div class="triage-preview">
+            <span class="bold-s text-secondary">Mensaje listo para WhatsApp</span>
+            <p id="triage-preview-text" class="triage-preview-text regular-s"></p>
+          </div>
+          <p class="triage-hint regular-s text-secondary">
+            Al pulsar enviar se abrirá WhatsApp con tu mensaje ya redactado. Si tienes fotos de referencia, podrás adjuntarlas directamente en el chat.
+          </p>
+        </div>
+
+        <p id="triage-error" class="triage-error regular-s" role="alert" hidden></p>
+
+        <div class="triage-actions">
+          <button type="button" id="triage-prev" class="btn btn-ghost" hidden>Atrás</button>
+          <button type="button" id="triage-cancel" class="btn btn-ghost">Cancelar</button>
+          <button type="button" id="triage-next" class="btn btn-primary">
+            <span>Siguiente</span>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+          <button type="submit" id="triage-submit" class="btn btn-whatsapp" hidden>
+            <span>Enviar por WhatsApp</span>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vercel
+.vercel
+
+# Logs
+*.log
+
+# Notas internas de coleta (não publicar)
+info.txt

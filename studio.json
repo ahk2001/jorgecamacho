@@ -1,0 +1,215 @@
+{
+  "brand": {
+    "name": "Jorge Camacho",
+    "tagline": "Estudio de Tatuajes",
+    "city": "Manzanares",
+    "neighborhood": "Ciudad Real",
+    "year": "2026"
+  },
+  "seo": {
+    "title": "JORGE CAMACHO — Estudio de Tatuajes en Manzanares (Ciudad Real)",
+    "description": "Estudio de tatuajes en Manzanares, Ciudad Real. Especialistas en Realismo en negro y gris, Blackwork, Fine Line y Cover-up bajo protocolo sanitario homologado."
+  },
+  "contact": {
+    "whatsapp": "34600000000",
+    "phone_display": "+34 600 000 000",
+    "instagram_handle": "jorgecamachotattoo",
+    "instagram_url": "https://www.instagram.com/jorgecamachotattoo/",
+    "address": "Barrio Nuevo Manzanares, 3 · 13200 Manzanares, Ciudad Real",
+    "schedule": "Lunes a Sábado · 11:00 a 20:00 (con cita previa)",
+    "maps_query": "Jorge Camacho Tattoo Studio, Barrio Nuevo Manzanares 3, Manzanares, Ciudad Real, España",
+    "whatsapp_default_msg": "Hola Jorge Camacho, quiero pedir presupuesto para un tatuaje."
+  },
+  "legal": {
+    "company_name": "Jorge Camacho Tattoo Studio",
+    "legal_address": "Barrio Nuevo Manzanares, 3, 13200 Manzanares, Ciudad Real, España",
+    "health_registry_region": "Castilla-La Mancha",
+    "nif_cif": "",
+    "email": ""
+  },
+  "images": {
+    "hero_desktop": "assets/images/homedesktop.png",
+    "hero_mobile": "assets/images/homemobile.png",
+    "studio_space": "assets/images/studio-space.jpg"
+  },
+  "works_section": {
+    "statement_html": "Piezas reales <span>sin filtros ni retoques.</span> Tinta sólida, realismo en negro y gris y cicatrización honesta <span>en nuestra piel.</span>",
+    "items": [
+      {
+        "image": "assets/images/tattoo-01.jpg",
+        "alt": "Tatuaje de realismo en negro y gris de Cristo con corona de espinas en hombro",
+        "title": "Corona de espinas",
+        "category": "realismo",
+        "artist": "Jorge Camacho",
+        "style_label": "Realismo · 6h sesión",
+        "year": "2025",
+        "caption": "REALISMO / JORGE CAMACHO · HOMBRO · SESIÓN DE 6 HORAS — RETRATO EN NEGRO Y GRIS"
+      },
+      {
+        "image": "assets/images/tattoo-02.jpg",
+        "alt": "Tatuaje realista de león rugiendo en antebrazo en negro y gris",
+        "title": "Rugido en la roca",
+        "category": "realismo",
+        "artist": "Jorge Camacho",
+        "style_label": "Realismo · 5h sesión",
+        "year": "2025",
+        "caption": "REALISMO / JORGE CAMACHO · ANTEBRAZO · SESIÓN DE 5 HORAS — FAUNA EN NEGRO Y GRIS"
+      },
+      {
+        "image": "assets/images/tattoo-03.jpg",
+        "alt": "Tatuaje realista de leona con tres cachorros en hombro",
+        "title": "Leona y manada",
+        "category": "realismo",
+        "artist": "Jorge Camacho",
+        "style_label": "Realismo · 6h sesión",
+        "year": "2025",
+        "caption": "REALISMO / JORGE CAMACHO · HOMBRO · SESIÓN DE 6 HORAS — COMPOSICIÓN EN SOMBRAS SUAVES"
+      },
+      {
+        "image": "assets/images/tattoo-04.jpg",
+        "alt": "Tatuaje realista del dios egipcio Horus con cetro y templos en antebrazo",
+        "title": "Horus solar",
+        "category": "realismo",
+        "artist": "Jorge Camacho",
+        "style_label": "Realismo · 6h sesión",
+        "year": "2025",
+        "caption": "REALISMO / JORGE CAMACHO · ANTEBRAZO · SESIÓN DE 6 HORAS — MITOLOGÍA EGIPCIA"
+      },
+      {
+        "image": "assets/images/tattoo-05.jpg",
+        "alt": "Tatuaje blackwork de caballero templario con espada y escudo",
+        "title": "Caballero templario",
+        "category": "blackwork",
+        "artist": "Jorge Camacho",
+        "style_label": "Blackwork · 4h sesión",
+        "year": "2024",
+        "caption": "BLACKWORK / JORGE CAMACHO · PIERNA · SESIÓN DE 4 HORAS — TEXTURA EN PUNTILLISMO Y GRISES"
+      }
+    ]
+  },
+  "artist": {
+    "role_eyebrow": "Fundador & Artista principal",
+    "name": "Jorge Camacho",
+    "specialty": "Realismo & Black and Grey",
+    "image": "assets/images/artist-01.jpg",
+    "alt": "Jorge Camacho, fundador y especialista en Realismo en negro y gris"
+  },
+  "showcase": {
+    "eyebrow": "Archivo técnico · Sin filtros",
+    "heading": "Piezas en detalle",
+    "items": [
+      {
+        "image": "assets/images/tattoo-06.jpg",
+        "alt": "Tatuaje realista de rostro femenino nórdico con cuervo y runa en antebrazo",
+        "tab_title": "Valkiria y cuervo",
+        "tab_subtitle": "Realismo · Jorge Camacho",
+        "stage_title": "Retrato nórdico y cuervo",
+        "desc": "Composición vertical adaptada al antebrazo con contraste profundo en el plumaje del cuervo, brillos nítidos en la mirada y degradados suaves en el rostro.",
+        "artist": "Jorge Camacho",
+        "zone": "Antebrazo exterior",
+        "duration": "6 horas · 1 sesión",
+        "style": "Realismo"
+      },
+      {
+        "image": "assets/images/tattoo-07.jpg",
+        "alt": "Tatuaje realista de león sobre jugador de fútbol con dorsal 10 en estadio",
+        "tab_title": "León y dorsal 10",
+        "tab_subtitle": "Realismo · Jorge Camacho",
+        "stage_title": "Homenaje en el estadio",
+        "desc": "Fusión de retrato animal realista y escena narrativa de estadio en microdetalle. Escala de grises equilibrada para conservar la lectura de la figura a distancia.",
+        "artist": "Jorge Camacho",
+        "zone": "Antebrazo completo",
+        "duration": "5 horas · 1 sesión",
+        "style": "Realismo"
+      },
+      {
+        "image": "assets/images/tattoo-08.jpg",
+        "alt": "Tatuaje dark realism de payaso con textura orgánica y grietas en negro y gris",
+        "tab_title": "Dark horror orgánico",
+        "tab_subtitle": "Black & Grey · Jorge Camacho",
+        "stage_title": "Payaso en textura dark",
+        "desc": "Pieza de alto contraste trabajada con negros saturados, volúmenes profundos y microtexturas agrietadas en la piel sin saturar el poro.",
+        "artist": "Jorge Camacho",
+        "zone": "Antebrazo",
+        "duration": "6 horas · 1 sesión",
+        "style": "Black & Grey"
+      },
+      {
+        "image": "assets/images/tattoo-09.jpg",
+        "alt": "Tatuaje de geisha sombría con flores de cerezo y trazos sumi-e en antebrazo",
+        "tab_title": "Geisha sumi-e",
+        "tab_subtitle": "Realismo & Blackwork · Jorge Camacho",
+        "stage_title": "Geisha y trazos de tinta",
+        "desc": "Retrato oriental con mirada velada, flores de cerezo en reserva de piel y pinceladas fluidas tipo sumi-e que envuelven la muñeca.",
+        "artist": "Jorge Camacho",
+        "zone": "Antebrazo interno",
+        "duration": "4,5 horas · 1 sesión",
+        "style": "Blackwork"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Clientes que confían en nuestra tinta.",
+    "subtitle": "Opiniones reales sobre el trato, la limpieza del estudio y el resultado tras la cicatrización.",
+    "items": [
+      {
+        "quote": "\"Me hice un retrato en realismo con Jorge y el nivel de detalle y limpieza del estudio impresiona desde que entras.\"",
+        "detail": "Abrió todo el material delante de mí y el resultado curado quedó brutal, con unas sombras limpias y naturales.",
+        "author": "Alejandro Morales",
+        "initials": "AM",
+        "style": "Realismo"
+      },
+      {
+        "quote": "\"Jorge captó exactamente la idea que llevaba tiempo buscando. Me asesoró sobre el tamaño y la composición en el brazo.\"",
+        "detail": "Trato muy cercano, diseño personalizado al milímetro y cero prisas durante toda la sesión.",
+        "author": "Laura Jiménez",
+        "initials": "LJ",
+        "style": "Realismo"
+      },
+      {
+        "quote": "\"Fui desde otro pueblo de Ciudad Real por recomendación y superó todas las expectativas con mi pieza en negro y gris.\"",
+        "detail": "Presupuesto claro desde el minuto uno, estudio impecable y seguimiento completo de la curación.",
+        "author": "David Sánchez",
+        "initials": "DS",
+        "style": "Blackwork"
+      },
+      {
+        "quote": "\"Era mi primer tatuaje grande y estaba nervioso, pero el ambiente del estudio transmite mucha calma y profesionalidad.\"",
+        "detail": "Cuidan cada detalle desde la primera consulta hasta las pautas de cuidado posterior. Volveré seguro.",
+        "author": "Elena Ruiz",
+        "initials": "ER",
+        "style": "Realismo"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Cómo funciona la señal para reservar cita?",
+      "answer": "Para bloquear día y sesión solicitamos una señal previa que se descuenta íntegramente del precio final del tatuaje. Si necesitas cambiar la fecha, avísanos con al menos 48 horas de antelación."
+    },
+    {
+      "question": "¿Qué cuidados debo seguir después de tatuarme?",
+      "answer": "Al terminar colocamos un parche protector transpirable o film según la pieza y te entregamos la guía escrita: lavado con jabón neutro, hidratación ligera sin exceso, evitar sol directo, piscina o mar durante 15 días y no rascar las costras."
+    },
+    {
+      "question": "¿Cuál es la edad mínima para tatuarse?",
+      "answer": "La edad mínima en nuestro estudio es de 18 años cumplidos, presentando DNI, NIE o pasaporte en vigor el día de la sesión. No realizamos tatuajes a menores aunque vengan acompañados."
+    },
+    {
+      "question": "¿Cómo puedo pedir presupuesto para un diseño personalizado?",
+      "answer": "Escríbenos por WhatsApp indicando la idea o estilo, la zona del cuerpo, el tamaño aproximado en centímetros y si tienes imágenes de referencia para darte una valoración precisa."
+    },
+    {
+      "question": "¿Hacéis cover-ups o arreglos de tatuajes antiguos?",
+      "answer": "Sí. Envíanos una foto nítida con luz natural del tatuaje actual por WhatsApp y valoraremos si se puede cubrir directamente o qué enfoque dará el mejor resultado."
+    }
+  ],
+  "triage": {
+    "styles": ["Realismo", "Black & Grey", "Blackwork", "Retrato", "Cover-up", "A consultar"],
+    "slots": [
+      { "label": "Flexible", "value": "Flexible", "default": true },
+      { "label": "Mañana", "value": "Mañana (11:00–14:30)", "default": false },
+      { "label": "Tarde", "value": "Tarde (15:30–20:00)", "default": false }
+    ]
+  }
+}
