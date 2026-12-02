@@ -773,6 +773,11 @@ button {
   transform: translateZ(0);
 }
 
+.section.reveal {
+  opacity: 1;
+  transform: none;
+}
+
 .hero.is-offscreen .hero-bg {
   visibility: hidden;
 }

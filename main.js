@@ -37,7 +37,7 @@
     if (!revealEls.length) return;
 
     const revealVisible = () => {
-      const limit = (window.innerHeight || 900) + 60;
+      const limit = (window.innerHeight || 900) + 300;
       for (let i = revealEls.length - 1; i >= 0; i--) {
         const el = revealEls[i];
         const rect = el.getBoundingClientRect();
@@ -56,7 +56,7 @@
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting || entry.boundingClientRect.top <= window.innerHeight) {
+          if (entry.isIntersecting || entry.boundingClientRect.top <= window.innerHeight + 300) {
             entry.target.classList.add('is-visible');
             observer.unobserve(entry.target);
             const idx = revealEls.indexOf(entry.target);
@@ -64,7 +64,7 @@
           }
         });
       },
-      { threshold: 0.01, rootMargin: '80px 0px 80px 0px' }
+      { threshold: 0.01, rootMargin: '300px 0px 300px 0px' }
     );
 
     revealEls.forEach((el) => observer.observe(el));
